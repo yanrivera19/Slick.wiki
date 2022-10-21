@@ -6,13 +6,15 @@
         id: 1,
         username: "yanrivera",
         email: "yanrivera@gmail.com",
-        workspaceId: 1
+        workspaceId: 1,
+        messagesId: []
       },
       2: {
         id: 2,
         username: "johndoe",
         email: "johndoe@gmail.com",
-        workspaceId: 2
+        workspaceId: 2,
+        messagesId: [1, 2]
       }
     },
     workspaces: {
@@ -35,16 +37,16 @@
            id: 1, 
            authorId: 2,
            content: "We has so much fun yesterday!",
-           directMessageId: 2,
-           groupMessageId: null,
+           directMessagesId: 2,
+           groupMessagesId: null,
            channelId: null
         },
         2: {
            id: 2, 
            authorId: 2,
            content: "I love you guys!",
-           directMessageId: null,
-           groupMessageId: 1,
+           directMessagesId: null,
+           groupMessagesId: 1,
            channelId: 1
         }
     },
