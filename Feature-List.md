@@ -1,6 +1,6 @@
 # Feature List
 
-Slick, a Slack clone, is a messaging application that allows users from a group or workspace to communicate with each other either through direct messages for one-on-one conversations, or through channels for group conversations, and provides a platform to organize these conversations.
+Slick, a Slack clone, is a messaging application that allows users from a group or workspace to communicate with each other either through direct messages, or through channels for group conversations, and provides a platform to organize these conversations.
 
 ### 1. Hosting on Heroku (10/28/2022, 0.5 days)
 
@@ -24,7 +24,7 @@ Slick, a Slack clone, is a messaging application that allows users from a group 
   + Users can create channels to have group conversations with users from same workspace
   + Users can edit their messages
 
-### 6. Group Messages (11/08/2022, 2 days)
+### 6. Direct Group Messages (11/08/2022, 2 days)
   + Users can create conversations between more than two users
   + Users can edit their messages
 
