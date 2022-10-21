@@ -45,5 +45,6 @@ Slick, a Slack clone, is a messaging application that allows users from a group 
   + Users can leave channel
   + React to Messages With Emojis
   + Users can share document files and images
+  + Make channels private
   + Audio and Video Messages
 
