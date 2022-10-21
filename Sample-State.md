@@ -6,14 +6,14 @@
         id: 1,
         username: "yanrivera",
         email: "yanrivera@gmail.com",
-        workspaceId: 1,
+        workspacesId: [1],
         messagesId: []
       },
       2: {
         id: 2,
         username: "johndoe",
         email: "johndoe@gmail.com",
-        workspaceId: 2,
+        workspacesId: [1],
         messagesId: [1, 2]
       }
     },
@@ -29,7 +29,10 @@
       2: {
         id: 2,
         name: "SF Hikers",
-        creatorId: 2
+        creatorId: 2,
+        usersId: [2],
+        channelsId: [],
+        directMessagesId: []
       }
     },
     messages: {
