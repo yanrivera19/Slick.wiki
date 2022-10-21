@@ -5,13 +5,13 @@
       1: {
         id: 1,
         username: "yanrivera",
-        email: "yanrivera@gmail.com"
+        email: "yanrivera@gmail.com",
         workspaceId: 1
       },
       2: {
         id: 2,
         username: "johndoe",
-        email: "johndoe@gmail.com"
+        email: "johndoe@gmail.com",
         workspaceId: 2
       }
     },
