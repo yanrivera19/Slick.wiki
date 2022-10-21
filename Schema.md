@@ -25,7 +25,6 @@
 |:------------------|:---------:|:------------------------------|
 | `id`              | integer   | not null, primary key         |
 | `name`            | string    | not null, indexed, unique     |
-| `users`           | array     |                               | 
 | `creator_id`      | bigint    | not null, indexed, foreign key|
 | `created_at`      | datetime  | not null                      |
 | `updated_at`      | datetime  | not null                      |
