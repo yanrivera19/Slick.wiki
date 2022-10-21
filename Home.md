@@ -1,6 +1,6 @@
 Welcome to the Slick wiki!
 
-+ [MVP List](mvp-list)
++ [Feature List](feture-list)
 + [Schema](schema)
 + [Routes](routes)
 + [Sample State](sample-state)
