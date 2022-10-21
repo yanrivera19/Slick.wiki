@@ -19,7 +19,10 @@
       1: {
         id: 1,
         name: "App Academy", 
-        creatorId: 1      
+        creatorId: 1,
+        usersId: [1, 2],
+        channelsId: [1],
+        directMessagesId: [1]
       },
       2: {
         id: 2,
@@ -35,13 +38,23 @@
            directMessageId: 2,
            groupMessageId: null,
            channelId: null
+        },
+        2: {
+           id: 2, 
+           authorId: 2,
+           content: "I love you guys!",
+           directMessageId: null,
+           groupMessageId: 1,
+           channelId: 1
         }
     },
     directMessages: {
-        1: {
-           id: 1, 
+        2: {
+           id: 2, 
            authorId: 2,
            workspaceId: 2,
+           messagesId: [1],
+           usersId: [2, 1]
         }
     },
     groupMessages: {
@@ -49,6 +62,8 @@
            id: 1, 
            authorId: 1,
            workspaceId: 1,
+           messagesId: [1],
+           usersId: [2, 1, 3]
         }
     },
     channels: {
@@ -57,7 +72,9 @@
            name: "golden-gate-announcements",
            creatorId: 2,
            workspaceId: 1, 
-           description: "Lectures: https://github.com/appacademy"
+           description: "Lectures: https://github.com/appacademy",
+           messagesId: [5, 7],
+           membersId: [2, 1, 3]
         }
     },
   },
