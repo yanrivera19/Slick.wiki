@@ -61,7 +61,6 @@
 | column name       | data type | details                       |
 |:------------------|:---------:|:------------------------------|
 | `id`              | integer   | not null, primary key         |
-| `content`         | text      | not null, indexed, unique     |
 | `author_id`       | bigint    | not null, indexed, foreign key|
 | `workspace_id`    | bigint    | not null, indexed, foreign key|           
 | `created_at`      | datetime  | not null                      |
@@ -80,7 +79,6 @@
 | column name       | data type | details                       |
 |:------------------|:---------:|:------------------------------|
 | `id`              | integer   | not null, primary key         |
-| `content`         | text      | not null, indexed, unique     |
 | `author_id`       | bigint    | not null, indexed, foreign key|   
 | `workspace_id`    | bigint    | not null, indexed, foreign key|       
 | `created_at`      | datetime  | not null                      |
