@@ -28,17 +28,17 @@ Slick, a Slack clone, is a messaging application that allows users from a group 
   + Users can create conversations between more than two users
   + Users can edit their messages
 
-### 5. Dashboard / Profiles (11/10/2018, 1 day)
+### 7. Dashboard / Profiles (11/10/2018, 1 day)
   + UI will give users access to the app's features
   + Users will have a profile with their contact information
 
-### 6. Search/Browse (11/11/2022, 1 day)
+### 8. Search/Browse (11/11/2022, 1 day)
   + Users can browse messages
   + Users can browse channels in their workspace
   + Users can browse other users in their workspace  
   + Users can search for other users through text to see that user's profile
 
-### 7. Production README (11/12/2022, 0.5 days)
+### 9. Production README (11/12/2022, 0.5 days)
 
 ## Bonus
 
