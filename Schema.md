@@ -14,6 +14,8 @@
 
 + index on `username, unique: true`
 + index on `email, unique: true`
++ index on `workspace_id`
++ `workspace_id` references `workspaces`
 + index on `session_token, unique: true`
 + `belongs_to workspaces`
 + `has_many messages`
@@ -29,6 +31,8 @@
 | `updated_at`      | datetime  | not null                      |
 
 + index on `name, unique: true`
++ index on `creator_id`
++ `creator_id` references `users`
 + `has_many users`
 + `has_many channels`
 + `has_many direct_messages`
@@ -47,7 +51,8 @@
 | `updated_at`       | datetime  | not null                      |
 
 + index on `content, unique: true`
-+ index on `author_id, unique: true`
++ index on `author_id`
++ `author_id` references `users`
 + `belongs_to user`
 + `belongs_to direct_message`
 + `belongs_to group_message`
@@ -64,7 +69,10 @@
 | `updated_at`      | datetime  | not null                      |
 
 + index on `content, unique: true`
-+ index on `author_id, unique: true`
++ index on `author_id`
++ index on `workspace_id`
++ `author_id` references `users`
++ `workspace_id` references `workspaces`
 + `belongs_to workspace`
 + `has_many messages`
 + `has_many users`
@@ -80,7 +88,10 @@
 | `updated_at`      | datetime  | not null                      |
 
 + index on `content, unique: true`
-+ index on `author_id, unique: true`
++ index on `author_id`
++ index on `workspace_id`
++ `author_id` references `users`
++ `workspace_id` references `workspaces`
 + `belongs_to conversation`
 + `belongs_to user`
 + `has_many users`
@@ -97,7 +108,10 @@
 | `updated_at`      | datetime  | not null                      |
 
 + index on `name, unique: true`
-+ index on `creator_id, unique: true`
++ index on `creator_id`
++ index on `workspace_id`
++ `creator_id` references `users`
++ `workspace_id` references `workspaces`
 + `has_many users`
 + `has_many messages`
 + `belongs_to user`
