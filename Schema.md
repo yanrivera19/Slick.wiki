@@ -71,7 +71,6 @@
 | column name       | data type | details                       |
 |:------------------|:---------:|:------------------------------|
 | `id`              | integer   | not null, primary key         |
-| `messages`        | array     | not null                      |
 | `author_id`       | bigint    | not null, indexed, foreign key|    
 | `type`            | string    | not null                      |
 | `users`           | array     | not null                      |     
