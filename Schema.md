@@ -39,14 +39,14 @@
 |:------------------|:---------:|:------------------------------|
 | `id`              | integer   | not null, primary key         |
 | `content`         | text      | not null, indexed, unique     |
-| `author_id`       | bigint    | not null, indexed, foreign key|         
+| `author_id`       | bigint    | not null, indexed, foreign key|   
+| `conversation_id` | bigint    | not null, indexed, foreign key|        
 | `created_at`      | datetime  | not null                      |
 | `updated_at`      | datetime  | not null                      |
 
 + index on `content, unique: true`
 + index on `author_id, unique: true`
-+ `has_many users`
-+ `has_many channels`
++ `belongs_to conversation`
 + `belongs_to user`
 
 ## `channels`
@@ -56,13 +56,15 @@
 | `name`            | text      | not null, indexed, unique     |
 | `creator_id`      | bigint    | not null, indexed, foreign key|    
 | `description`     | string    |                               |
-| `users`           | array     | not null                      |     
+| `users`           | array     | not null                      | 
+| `messages`        | array     | not null                      |    
 | `created_at`      | datetime  | not null                      |
 | `updated_at`      | datetime  | not null                      |
 
 + index on `name, unique: true`
 + index on `creator_id, unique: true`
 + `has_many users`
++ `has_many messages`
 + `belongs_to user`
 
 ## `conversations`
@@ -77,5 +79,6 @@
 | `updated_at`      | datetime  | not null                      |
 
 + index on `author_id, unique: true`
++ `has_many messages`
 + `has_many users`
 + `belongs_to user`
