@@ -109,7 +109,7 @@
 + index on `workspace_id`
 + `creator_id` references `users`
 + `workspace_id` references `workspaces`
-+ `has_many users`
++ `has_many members`
 + `has_many messages`
 + `belongs_to user`
 + `belongs_to workspace`
