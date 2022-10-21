@@ -38,23 +38,23 @@
 + `belongs_to user`
 
 ## `messages`
-| column name        | data type | details                       |
-|:-------------------|:---------:|:------------------------------|
-| `id`               | integer   | not null, primary key         |
-| `content`          | text      | not null, indexed, unique     |
-| `author_id`        | bigint    | not null, indexed, foreign key| 
-| `direct_message_id`| bigint    | indexed, foreign key          |    
-| `group_message_id` | bigint    | indexed, foreign key          | 
-| `channel_id`       | bigint    | indexed, foreign key          |    
-| `created_at`       | datetime  | not null                      |
-| `updated_at`       | datetime  | not null                      |
+| column name         | data type | details                       |
+|:--------------------|:---------:|:------------------------------|
+| `id`                | integer   | not null, primary key         |
+| `content`           | text      | not null, indexed, unique     |
+| `author_id`         | bigint    | not null, indexed, foreign key| 
+| `direct_messages_id`| bigint    | indexed, foreign key          |    
+| `group_messages_id` | bigint    | indexed, foreign key          | 
+| `channel_id`        | bigint    | indexed, foreign key          |    
+| `created_at`        | datetime  | not null                      |
+| `updated_at`        | datetime  | not null                      |
 
 + index on `content, unique: true`
 + index on `author_id`
 + `author_id` references `users`
 + `belongs_to user`
-+ `belongs_to direct_message`
-+ `belongs_to group_message`
++ `belongs_to direct_messages`
++ `belongs_to group_messages`
 + `belongs_to channel`
 
 ## `direct_messages`
@@ -89,7 +89,6 @@
 + index on `workspace_id`
 + `author_id` references `users`
 + `workspace_id` references `workspaces`
-+ `belongs_to conversation`
 + `belongs_to user`
 + `has_many users`
 + `has_many messages`
