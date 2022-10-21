@@ -38,11 +38,11 @@ Slick, a Slack clone, is a messaging application that allows users from a group 
   + Users can browse other users in their workspace  
   + Users can search for other users through text to see that user's profile
 
-### 7. Production README (11/15/2022, 0.5 days)
+### 7. Production README (11/12/2022, 0.5 days)
 
 ## Bonus
 
-### React to Messages With Emojis
+  + React to Messages With Emojis
 
-### Audio and Video Messages
+  + Audio and Video Messages
 
