@@ -41,14 +41,14 @@
            authorId: 2,
            content: "We has so much fun yesterday!",
            directMessagesId: 2,
-           groupMessagesId: null,
+           groupMessagesId: [],
            channelId: null
         },
         2: {
            id: 2, 
            authorId: 2,
            content: "I love you guys!",
-           directMessagesId: null,
+           directMessagesId: [],
            groupMessagesId: 1,
            channelId: 1
         }
