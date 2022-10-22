@@ -56,56 +56,48 @@
 | `id`                | integer   | not null, primary key         |
 | `content`           | text      | not null, indexed, unique     |
 | `author_id`         | bigint    | not null, indexed, foreign key| 
-| `direct_messages_id`| bigint    | indexed, foreign key          |    
-| `group_messages_id` | bigint    | indexed, foreign key          | 
-| `channel_id`        | bigint    | indexed, foreign key          |    
+| `messageable_id`    | bigint    | indexed                       |    
+| `messageable_type`  | string    | indexed                       |    
 | `created_at`        | datetime  | not null                      |
 | `updated_at`        | datetime  | not null                      |
 
 + index on `content, unique: true`
 + index on `author_id`
++ index on `messageable_id`
++ index on `messageable_type`
 + `author_id` references `users`
 + `belongs_to user`
-+ `belongs_to direct_messages`
-+ `belongs_to group_messages`
-+ `belongs_to channel`
++ `belongs_to messageable, polymorphic: true`
+
 
 ## `direct_messages`
 | column name       | data type | details                       |
 |:------------------|:---------:|:------------------------------|
 | `id`              | integer   | not null, primary key         |
-| `author_id`       | bigint    | not null, indexed, foreign key|
 | `workspace_id`    | bigint    | not null, indexed, foreign key|           
 | `created_at`      | datetime  | not null                      |
 | `updated_at`      | datetime  | not null                      |
 
 + index on `content, unique: true`
-+ index on `author_id`
 + index on `workspace_id`
-+ `author_id` references `users`
 + `workspace_id` references `workspaces`
 + `belongs_to workspace`
-+ `belongs_to user`
-+ `has_many messages`
++ `has_many messages, as messageable`
 + `has_many users`
 
 ## `group_messages`
 | column name       | data type | details                       |
 |:------------------|:---------:|:------------------------------|
-| `id`              | integer   | not null, primary key         |
-| `author_id`       | bigint    | not null, indexed, foreign key|   
+| `id`              | integer   | not null, primary key         |  
 | `workspace_id`    | bigint    | not null, indexed, foreign key|       
 | `created_at`      | datetime  | not null                      |
 | `updated_at`      | datetime  | not null                      |
 
 + index on `content, unique: true`
-+ index on `author_id`
 + index on `workspace_id`
-+ `author_id` references `users`
 + `workspace_id` references `workspaces`
-+ `belongs_to user`
 + `has_many users`
-+ `has_many messages`
++ `has_many messages, as messageable`
 
 ## `channels`
 | column name       | data type | details                       |
@@ -124,6 +116,6 @@
 + `creator_id` references `users`
 + `workspace_id` references `workspaces`
 + `has_many members`
-+ `has_many messages`
++ `has_many messages, as messageable`
 + `belongs_to user`
 + `belongs_to workspace`
