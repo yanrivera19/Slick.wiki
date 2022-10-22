@@ -30,16 +30,16 @@
            id: 1, 
            authorId: 2,
            content: "We has so much fun yesterday!",
-           directMessagesId: 2,
-           groupMessagesId: null,
+           directMessageId: 2,
+           groupMessageId: null,
            channelId: null
         },
         2: {
            id: 2, 
            authorId: 2,
            content: "I love you guys!",
-           directMessagesId: null,
-           groupMessagesId: 1,
+           directMessageId: null,
+           groupMessageId: 1,
            channelId: null
         }
     },
