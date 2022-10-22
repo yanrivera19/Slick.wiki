@@ -85,6 +85,7 @@
 + `author_id` references `users`
 + `workspace_id` references `workspaces`
 + `belongs_to workspace`
++ `belongs_to user`
 + `has_many messages`
 + `has_many users`
 
