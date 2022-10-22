@@ -34,6 +34,22 @@
 + `has_many direct_messages`
 + `belongs_to user`
 
+## `user_workspaces`
+| column name       | data type | details                       |
+|:------------------|:---------:|:------------------------------|
+| `id`              | integer   | not null, primary key         |
+| `user_id`         | bigint    | not null, indexed, foreign key|
+| `workspace_id`    | bigint    | not null, indexed, foreign key|
+| `created_at`      | datetime  | not null                      |
+| `updated_at`      | datetime  | not null                      |
+
++ index on `user_id`
++ index on `workspace_id`
++ `user_id` references `users`
++ `workspace_id` references `workspaces`
++ `belongs_to user`
++ `belongs_to workspaces`
+
 ## `messages`
 | column name         | data type | details                       |
 |:--------------------|:---------:|:------------------------------|
