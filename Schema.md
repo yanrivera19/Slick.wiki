@@ -14,25 +14,30 @@
 + index on `username, unique: true`
 + index on `email, unique: true`
 + index on `session_token, unique: true`
-+ `belongs_to workspaces`
++ `has_many user_workspaces`
++ `has_many user_direct_messages`
++ `has_many user_channels`
++ `has_many user_group_messages`
 + `has_many messages`
++ `has_many workplaces`
++ `has_many channels`
 
 ## `workspaces`
 | column name       | data type | details                       |
 |:------------------|:---------:|:------------------------------|
 | `id`              | integer   | not null, primary key         |
 | `name`            | string    | not null, indexed, unique     |
-| `creator_id`      | bigint    | not null, indexed, foreign key|
+| `owner_id`        | bigint    | not null, indexed, foreign key|
 | `created_at`      | datetime  | not null                      |
 | `updated_at`      | datetime  | not null                      |
 
 + index on `name, unique: true`
-+ index on `creator_id`
-+ `creator_id` references `users`
-+ `has_many users`
++ index on `owner_id`
++ `owner_id` references `users`
++ `has_and_belongs_to_many user_workspaces`
 + `has_many channels`
 + `has_many direct_messages`
-+ `belongs_to user`
++ `belongs_to owner` 
 
 ## `user_workspaces`
 | column name       | data type | details                       |
@@ -66,7 +71,7 @@
 + index on `messageable_id`
 + index on `messageable_type`
 + `author_id` references `users`
-+ `belongs_to user`
++ `belongs_to author`
 + `belongs_to messageable, polymorphic: true`
 
 
@@ -83,7 +88,7 @@
 + `workspace_id` references `workspaces`
 + `belongs_to workspace`
 + `has_many messages, as messageable`
-+ `has_many users`
++ `has_and_belongs_to_many user_direct_messages`
 
 ## `user_direct_messages`
 | column name         | data type | details                       |
@@ -112,8 +117,9 @@
 + index on `content, unique: true`
 + index on `workspace_id`
 + `workspace_id` references `workspaces`
-+ `has_many users`
++ `has_and_belongs_to_many user_group_messages`
 + `has_many messages, as messageable`
++ `belongs_to workspace`
 
 ## `user_group_messages`
 | column name         | data type | details                       |
@@ -135,22 +141,20 @@
 | column name       | data type | details                       |
 |:------------------|:---------:|:------------------------------|
 | `id`              | integer   | not null, primary key         |
-| `name`            | text      | not null, indexed, unique     |
-| `creator_id`      | bigint    | not null, indexed, foreign key|    
+| `name`            | text      | not null, indexed, unique     |  
 | `workspace_id`    | bigint    | not null, indexed, foreign key|  
+| `owner_id`        | bigint    | not null, indexed, foreign key|
 | `description`     | string    |                               |   
 | `created_at`      | datetime  | not null                      |
 | `updated_at`      | datetime  | not null                      |
 
 + index on `name, unique: true`
-+ index on `creator_id`
 + index on `workspace_id`
-+ `creator_id` references `users`
 + `workspace_id` references `workspaces`
-+ `has_many members`
 + `has_many messages, as messageable`
-+ `belongs_to user`
++ `has_and_belongs_to_many user_channels`
 + `belongs_to workspace`
++ `belongs_to owner`
 
 ## `user_channels`
 | column name         | data type | details                       |
