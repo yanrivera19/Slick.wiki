@@ -48,7 +48,7 @@
 + `user_id` references `users`
 + `workspace_id` references `workspaces`
 + `belongs_to user`
-+ `belongs_to workspaces`
++ `belongs_to workspace`
 
 ## `messages`
 | column name         | data type | details                       |
@@ -85,6 +85,22 @@
 + `has_many messages, as messageable`
 + `has_many users`
 
+## `user_direct_messages`
+| column name         | data type | details                       |
+|:--------------------|:---------:|:------------------------------|
+| `id`                | integer   | not null, primary key         |
+| `user_id`           | bigint    | not null, indexed, foreign key|
+| `direct_message_id` | bigint    | not null, indexed, foreign key|
+| `created_at`        | datetime  | not null                      |
+| `updated_at`        | datetime  | not null                      |
+
++ index on `user_id`
++ index on `direct_message_id`
++ `user_id` references `users`
++ `direct_message_id` references `direct_messages`
++ `belongs_to user`
++ `belongs_to direct_message`
+
 ## `group_messages`
 | column name       | data type | details                       |
 |:------------------|:---------:|:------------------------------|
@@ -98,6 +114,22 @@
 + `workspace_id` references `workspaces`
 + `has_many users`
 + `has_many messages, as messageable`
+
+## `user_group_messages`
+| column name         | data type | details                       |
+|:--------------------|:---------:|:------------------------------|
+| `id`                | integer   | not null, primary key         |
+| `user_id`           | bigint    | not null, indexed, foreign key|
+| `group_message_id`  | bigint    | not null, indexed, foreign key|
+| `created_at`        | datetime  | not null                      |
+| `updated_at`        | datetime  | not null                      |
+
++ index on `user_id`
++ index on `group_message_id`
++ `user_id` references `users`
++ `group_message_id` references `group_messages`
++ `belongs_to user`
++ `belongs_to group_message`
 
 ## `channels`
 | column name       | data type | details                       |
@@ -119,3 +151,19 @@
 + `has_many messages, as messageable`
 + `belongs_to user`
 + `belongs_to workspace`
+
+## `user_channels`
+| column name         | data type | details                       |
+|:--------------------|:---------:|:------------------------------|
+| `id`                | integer   | not null, primary key         |
+| `user_id`           | bigint    | not null, indexed, foreign key|
+| `channel_id`        | bigint    | not null, indexed, foreign key|
+| `created_at`        | datetime  | not null                      |
+| `updated_at`        | datetime  | not null                      |
+
++ index on `user_id`
++ index on `channel_id`
++ `user_id` references `users`
++ `channel_id` references `channels`
++ `belongs_to user`
++ `belongs_to channel`
