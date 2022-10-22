@@ -5,34 +5,24 @@
       1: {
         id: 1,
         username: "yanrivera",
-        email: "yanrivera@gmail.com",
-        workspacesId: [1],
-        messagesId: []
+        email: "yanrivera@gmail.com"
       },
       2: {
         id: 2,
         username: "johndoe",
-        email: "johndoe@gmail.com",
-        workspacesId: [1],
-        messagesId: [1, 2]
+        email: "johndoe@gmail.com"
       }
     },
     workspaces: {
       1: {
         id: 1,
         name: "App Academy", 
-        creatorId: 1,
-        usersId: [1, 2],
-        channelsId: [1],
-        directMessagesId: [1]
+        creatorId: 1
       },
       2: {
         id: 2,
         name: "SF Hikers",
-        creatorId: 2,
-        usersId: [2],
-        channelsId: [],
-        directMessagesId: []
+        creatorId: 2
       }
     },
     messages: {
@@ -57,18 +47,14 @@
         2: {
            id: 2, 
            authorId: 2,
-           workspaceId: 2,
-           messagesId: [1],
-           usersId: [2, 1]
+           workspaceId: 2
         }
     },
     groupMessages: {
         1: {
            id: 1, 
            authorId: 1,
-           workspaceId: 1,
-           messagesId: [1],
-           usersId: [2, 1, 3]
+           workspaceId: 1
         }
     },
     channels: {
@@ -77,9 +63,7 @@
            name: "golden-gate-announcements",
            creatorId: 2,
            workspaceId: 1, 
-           description: "Lectures: https://github.com/appacademy",
-           messagesId: [5, 7],
-           membersId: [2, 1, 3]
+           description: "Lectures: https://github.com/appacademy"
         }
     },
   },
