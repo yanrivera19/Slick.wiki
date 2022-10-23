@@ -67,14 +67,14 @@
 	id: 1,
 	authorId: 1,
 	content: "We has so much fun yesterday!",
-        messageable_type: "direct_messages",
+        messageable_type: "conversations",
         messageable_id: 1
 	},
       2: {
 	id: 2,
 	authorId: 2,
 	content: "Wow!",
-        messageable_type: "group_messages",
+        messageable_type: "conversations",
         messageable_id: 1
       },
       3: {
