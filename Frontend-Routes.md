@@ -16,5 +16,7 @@ __NOTE:__ For now, just showing main components for each route
   + `CreateNewWorkspace`
 + `/client/client-id/workspace-id`
   + `Workspace`
-+ `/client/client-id/workspace-id/rimeto_profile/user-id`
-  + `Profile`
++ `/client/client-id/workspace-id/channel-id`
+  + `Conversation`
++ `/client/client-id/workspace-id/conversation-id`
+  + `Conversation`
