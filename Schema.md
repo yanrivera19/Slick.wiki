@@ -14,13 +14,15 @@
 + index on `username, unique: true`
 + index on `email, unique: true`
 + index on `session_token, unique: true`
++ `has_many messages`
 + `has_many user_workspaces`
 + `has_many user_direct_messages`
 + `has_many user_channels`
 + `has_many user_group_messages`
-+ `has_many messages`
-+ `has_many workplaces`
-+ `has_many channels`
++ `has_many direct_messages, through: user_direct_messages`
++ `has_many group_messages, through: user_group_messages`
++ `has_many workplaces, through: user_workplaces`
++ `has_many channels, through: user_channels`
 
 ## `workspaces`
 | column name       | data type | details                       |
@@ -34,7 +36,7 @@
 + index on `name, unique: true`
 + index on `owner_id`
 + `owner_id` references `users`
-+ `has_and_belongs_to_many user_workspaces`
++ `has_many users, through: user_workspaces`
 + `has_many channels`
 + `has_many direct_messages`
 + `belongs_to owner` 
@@ -88,7 +90,7 @@
 + `workspace_id` references `workspaces`
 + `belongs_to workspace`
 + `has_many messages, as messageable`
-+ `has_and_belongs_to_many user_direct_messages`
++ `has_many users, through: user_direct_messages`
 
 ## `user_direct_messages`
 | column name         | data type | details                       |
@@ -117,7 +119,7 @@
 + index on `content, unique: true`
 + index on `workspace_id`
 + `workspace_id` references `workspaces`
-+ `has_and_belongs_to_many user_group_messages`
++ `has_many users, through: user_group_messages`
 + `has_many messages, as messageable`
 + `belongs_to workspace`
 
@@ -152,7 +154,7 @@
 + index on `workspace_id`
 + `workspace_id` references `workspaces`
 + `has_many messages, as messageable`
-+ `has_and_belongs_to_many user_channels`
++ `has_many users, through: user_channels`
 + `belongs_to workspace`
 + `belongs_to owner`
 
