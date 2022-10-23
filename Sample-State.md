@@ -22,46 +22,12 @@
       1: {
         id: 1,
         name: "App Academy",
-        ownerId: 1,
-        users: {
-          1: {
-	    id: 1,
-	    username: "yanrivera",
-	    email: "yanrivera@gmail.com"
-          },
-          2: {
-            id: 2,
-	    username: "johndoe",
-	    email: "johndoe@gmail.com"
-	  },
-	  3: {
-	    id: 3,
-	    username: "cocolopez",
-	    email: "cocolopez@gmail.com"
-	  }
-        }
+        ownerId: 1
       },
       2: {
         id: 2,
         name: "SF Hikers",
-        ownerId: 2,
-	users: {
-          1: {
-	    id: 1,
-	    username: "yanrivera",
-	    email: "yanrivera@gmail.com"
-	  },
-	  2: {
-	    id: 2,
-	    username: "johndoe",
-	    email: "johndoe@gmail.com"
-	  },
-	  3: {
-	    id: 3,
-	    username: "cocolopez",
-	    email: "cocolopez@gmail.com"
-	  }
-        }
+        ownerId: 2
       }
     },
     user_workspaces: {
@@ -119,45 +85,41 @@
         messageable_id: 1
       }
     },
-    directMessages: {
+    conversations: {
       1: {
 	id: 1,
 	workspaceId: 1
+      },
+      2: {
+	id: 2,
+	workspaceId: 1
       }
     },
-    user_direct_messages: {
+    user_conversations: {
       1: {
         id: 1,
         userId: 1,
-        directMessageId: 1
+        conversationId: 1
       },
       2: {
         id: 2,
         userId: 2,
-        directMessageId: 1
-      },
-    },
-    groupMessages: {
-      1: {
-	id: 1,
-	workspaceId: 1
-      }
-    },
-    user_group_messages: {
-      1: {
-        id: 1,
-        userId: 1,
-        groupMessageId: 1
-      },
-      2: {
-        id: 2,
-        userId: 2,
-        groupMessageId: 1
+        conversationId: 1
       },
       3: {
         id: 3,
+        userId: 1,
+        conversationId: 2
+      },
+      4: {
+        id: 4,
+        userId: 2,
+        conversationId: 2
+      },
+      5: {
+        id: 5,
         userId: 3,
-        groupMessageId: 1
+        conversationId: 2
       },
     },
     channels: {
