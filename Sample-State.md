@@ -67,22 +67,22 @@
 	id: 1,
 	authorId: 1,
 	content: "We has so much fun yesterday!",
-        messageable_type: "direct_message",
-        messageable_id: 1
+        messageableType: "direct_message",
+        messageableId: 1
 	},
       2: {
 	id: 2,
 	authorId: 2,
 	content: "Wow!",
-        messageable_type: "direct_message",
-        messageable_id: 1
+        messageableType: "direct_message",
+        messageableId: 1
       },
       3: {
         id: 3,
 	authorId: 3,
 	content: "What's up?",
-        messageable_type: "channel",
-        messageable_id: 1
+        messageableType: "channel",
+        messageableId: 1
       }
     },
     direct_messages: {
