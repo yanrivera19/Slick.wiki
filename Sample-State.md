@@ -67,25 +67,25 @@
 	id: 1,
 	authorId: 1,
 	content: "We has so much fun yesterday!",
-        messageable_type: "conversations",
+        messageable_type: "direct_message",
         messageable_id: 1
 	},
       2: {
 	id: 2,
 	authorId: 2,
 	content: "Wow!",
-        messageable_type: "conversations",
+        messageable_type: "direct_message",
         messageable_id: 1
       },
       3: {
         id: 3,
 	authorId: 3,
 	content: "What's up?",
-        messageable_type: "channels",
+        messageable_type: "channel",
         messageable_id: 1
       }
     },
-    conversations: {
+    direct_messages: {
       1: {
 	id: 1,
 	workspaceId: 1
@@ -95,31 +95,31 @@
 	workspaceId: 1
       }
     },
-    user_conversations: {
+    user_direct_messages: {
       1: {
         id: 1,
         userId: 1,
-        conversationId: 1
+        directMessageId: 1
       },
       2: {
         id: 2,
         userId: 2,
-        conversationId: 1
+        directMessageId: 1
       },
       3: {
         id: 3,
         userId: 1,
-        conversationId: 2
+        directMessageId: 2
       },
       4: {
         id: 4,
         userId: 2,
-        conversationId: 2
+        directMessageId: 2
       },
       5: {
         id: 5,
         userId: 3,
-        conversationId: 2
+        directMessageId: 2
       },
     },
     channels: {
