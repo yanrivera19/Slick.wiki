@@ -20,9 +20,9 @@
 + `PATCH /api/messages` - edits a message (only by author)
 + `DELETE /api/messages` - deletes a message (only by author)
 
-### conversations
-+ `GET /api/conversations` - returns conversations of current user in current workspace
-+ `POST /api/conversations` - creates a new conversation (either direct or group)
+### direct_messages
++ `GET /api/direct_messages` - returns direct messages of current user in current workspace
++ `POST /api/direct_messages` - creates a new direct message
 
 ### channels 
 + `GET /api/channels` - returns channels of workspace
