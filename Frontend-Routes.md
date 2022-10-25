@@ -1,7 +1,5 @@
 ## Frontend Routes
 
-__NOTE:__ For now, just showing main components for each route
-
 + `/`
   + `HomePage`
     + `NavBar`
