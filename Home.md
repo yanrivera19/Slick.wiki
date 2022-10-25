@@ -8,4 +8,3 @@ Welcome to the Slick wiki!
 + [Backend Routes](backend-routes)
 + [Sample State](sample-state)
 + [Component Hierarchy](component-hierarchy)
-+ [Wireframes](wireframes)
