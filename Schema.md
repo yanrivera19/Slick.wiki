@@ -15,9 +15,9 @@
 - index on `session_token, unique: true`
 - `has_many messages`
 - `has_many user_workspaces`
-- `has_many user_conversations`
+- `has_many user_direct_messages`
 - `has_many user_channels`
-- `has_many conversations, through: user_coversations`
+- `has_many conversations, through: user_direct_messages`
 - `has_many workplaces, through: user_workplaces`
 - `has_many channels, through: user_channels`
 
@@ -36,7 +36,7 @@
 - `owner_id` references `users`
 - `has_many users, through: user_workspaces`
 - `has_many channels`
-- `has_many conversations`
+- `has_many direct_messages`
 - `belongs_to owner`
 
 ## `user_workspaces`
@@ -76,7 +76,7 @@
 - `belongs_to author`
 - `belongs_to messageable, polymorphic: true`
 
-## `conversations`
+## `direct_messages`
 
 | column name    | data type | details                        |
 | :------------- | :-------: | :----------------------------- |
@@ -88,26 +88,26 @@
 - index on `workspace_id`
 - `workspace_id` references `workspaces`
 - `belongs_to workspace`
-- `has_many user_conversations`
+- `has_many user_direct_messages`
 - `has_many messages, as messageable`
-- `has_many users, through: user_conversations`
+- `has_many users, through: user_direct_messages`
 
-## `user_conversations`
+## `user_direct_messages`
 
-| column name       | data type | details                        |
-| :---------------- | :-------: | :----------------------------- |
-| `id`              |  integer  | not null, primary key          |
-| `user_id`         |  bigint   | not null, indexed, foreign key |
-| `conversation_id` |  bigint   | not null, indexed, foreign key |
-| `created_at`      | datetime  | not null                       |
-| `updated_at`      | datetime  | not null                       |
+| column name        | data type | details                        |
+| :----------------- | :-------: | :----------------------------- |
+| `id`               |  integer  | not null, primary key          |
+| `user_id`          |  bigint   | not null, indexed, foreign key |
+| `direct_message_id`|  bigint   | not null, indexed, foreign key |
+| `created_at`       | datetime  | not null                       |
+| `updated_at`       | datetime  | not null                       |
 
 - index on `user_id`
-- index on `conversation_id`
+- index on `direct_message_id`
 - `user_id` references `users`
-- `conversation_id` references `conversations`
+- `direct_message_id` references `direct_messages`
 - `belongs_to user`
-- `belongs_to conversation`
+- `belongs_to direct_messages`
 
 ## `channels`
 
