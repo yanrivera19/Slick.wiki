@@ -13,22 +13,18 @@ Slick, a Slack clone, is a messaging application that allows users from a worksp
   + Users can choose which workspace to work on
   + Users can invite people to their workspaces
   + Users can join other workspaces
-  + Users can switch between the workspaces that they belong to  
+  + Users can switch between their workspaces
 
 ### 4. WebSocket / Live Chat / Direct Messages (11/04/2022, 3 days)
   + Users can communicate with other users in real time through messages
   + Users can edit their messages
   + Users can delete their messages
 
-### 5. Channels (11/06/2022, 2 days)
+### 5. Channels (11/07/2022, 2 days)
   + Users can create channels to have group conversations with users from same workspace
   + Users can edit their messages
 
-### 6. Direct Group Messages (11/08/2022, 2 days)
-  + Users can create conversations between more than two users
-  + Users can edit their messages
-
-### 7. Production README (11/09/2022, 0.5 days)
+### 6. Production README (11/09/2022, 0.5 days)
 
 ## Bonus
   + Users will have a profile with their contact information
@@ -43,4 +39,3 @@ Slick, a Slack clone, is a messaging application that allows users from a worksp
   + Users can share document files and images
   + Make channels private
   + Audio and Video Messages
-
