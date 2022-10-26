@@ -14,12 +14,12 @@
 - index on `email, unique: true`
 - index on `session_token, unique: true`
 - `has_many messages`
-- `has_many user_workspaces`
-- `has_many user_direct_messages`
-- `has_many user_channels`
-- `has_many conversations, through: user_direct_messages`
-- `has_many workplaces, through: user_workplaces`
-- `has_many channels, through: user_channels`
+- `has_many workspace_subscriptions`
+- `has_many direct_message_subscriptions`
+- `has_many channel_subscriptions`
+- `has_many conversations, through: direct_message_subscriptions`
+- `has_many workplaces, through: workspace_subscriptions`
+- `has_many channels, through: channel_subscriptions`
 
 ## `workspaces`
 
@@ -34,12 +34,12 @@
 - index on `name, unique: true`
 - index on `owner_id`
 - `owner_id` references `users`
-- `has_many users, through: user_workspaces`
+- `has_many users, through: workspace_subscriptions`
 - `has_many channels`
 - `has_many direct_messages`
 - `belongs_to owner`
 
-## `user_workspaces`
+## `workspace_subscriptions`
 
 | column name    | data type | details                        |
 | :------------- | :-------: | :----------------------------- |
@@ -90,9 +90,9 @@
 - `belongs_to workspace`
 - `has_many user_direct_messages`
 - `has_many messages, as messageable`
-- `has_many users, through: user_direct_messages`
+- `has_many users, through: direct_message_subscriptions`
 
-## `user_direct_messages`
+## `direct_message_subscriptions`
 
 | column name        | data type | details                        |
 | :----------------- | :-------: | :----------------------------- |
@@ -125,11 +125,11 @@
 - index on `workspace_id`
 - `workspace_id` references `workspaces`
 - `has_many messages, as messageable`
-- `has_many users, through: user_channels`
+- `has_many users, through: channel_subscriptions`
 - `belongs_to workspace`
 - `belongs_to owner`
 
-## `user_channels`
+## `channel_subscriptions`
 
 | column name  | data type | details                        |
 | :----------- | :-------: | :----------------------------- |
