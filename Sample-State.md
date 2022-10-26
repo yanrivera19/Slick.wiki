@@ -30,7 +30,7 @@
         ownerId: 2
       }
     },
-    user_workspaces: {
+    userWorkspaces: {
       1: {
         id: 1,
         userId: 1,
@@ -67,14 +67,14 @@
 	id: 1,
 	authorId: 1,
 	content: "We has so much fun yesterday!",
-        messageableType: "direct_message",
+        messageableType: "directMessage",
         messageableId: 1
 	},
       2: {
 	id: 2,
 	authorId: 2,
 	content: "Wow!",
-        messageableType: "direct_message",
+        messageableType: "directMessage",
         messageableId: 1
       },
       3: {
@@ -85,7 +85,7 @@
         messageableId: 1
       }
     },
-    direct_messages: {
+    directMessages: {
       1: {
 	id: 1,
 	workspaceId: 1
@@ -95,7 +95,7 @@
 	workspaceId: 1
       }
     },
-    user_direct_messages: {
+    userDirectMessages: {
       1: {
         id: 1,
         userId: 1,
@@ -131,7 +131,7 @@
         description: "Lectures: https://github.com/appacademy"
       }
     },
-    user_channels: {
+    userChannels: {
       1: {
         id: 1,
         userId: 1,
