@@ -18,7 +18,7 @@
 - `has_many direct_message_subscriptions`
 - `has_many channel_subscriptions`
 - `has_many conversations, through: direct_message_subscriptions`
-- `has_many workplaces, through: workspace_subscriptions`
+- `has_many workspaces, through: workspace_subscriptions`
 - `has_many channels, through: channel_subscriptions`
 
 ## `workspaces`
