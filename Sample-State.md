@@ -30,7 +30,7 @@
         ownerId: 2
       }
     },
-    userWorkspaces: {
+    workspaceSubscriptions: {
       1: {
         id: 1,
         userId: 1,
@@ -95,7 +95,7 @@
 	workspaceId: 1
       }
     },
-    userDirectMessages: {
+    directMessageSubscriptions: {
       1: {
         id: 1,
         userId: 1,
@@ -131,7 +131,7 @@
         description: "Lectures: https://github.com/appacademy"
       }
     },
-    userChannels: {
+    channelSubscriptions: {
       1: {
         id: 1,
         userId: 1,
