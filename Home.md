@@ -1,6 +1,6 @@
 Welcome to the Slick wiki!
 
-[Slick Live]()
+[Slick Live](https://slick-x3v8.onrender.com/)
 
 + [Feature List](feature-list)
 + [Schema](schema)
